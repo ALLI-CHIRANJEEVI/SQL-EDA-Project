@@ -1,0 +1,56 @@
+﻿All Tables,dbo,spt_fallback_db,BASE TABLE
+All Tables,dbo,spt_fallback_dev,BASE TABLE
+All Tables,dbo,spt_fallback_usg,BASE TABLE
+All Tables,dbo,spt_values,VIEW
+All Tables,dbo,spt_monitor,BASE TABLE
+All Tables,dbo,MSreplication_options,BASE TABLE
+All Columns,dbo,spt_fallback_db,dbid
+All Columns,dbo,spt_fallback_db,name
+All Columns,dbo,spt_fallback_db,status
+All Columns,dbo,spt_fallback_db,version
+All Columns,dbo,spt_fallback_db,xdttm_ins
+All Columns,dbo,spt_fallback_db,xdttm_last_ins_upd
+All Columns,dbo,spt_fallback_db,xfallback_dbid
+All Columns,dbo,spt_fallback_db,xserver_name
+All Columns,dbo,spt_fallback_dev,high
+All Columns,dbo,spt_fallback_dev,low
+All Columns,dbo,spt_fallback_dev,name
+All Columns,dbo,spt_fallback_dev,phyname
+All Columns,dbo,spt_fallback_dev,status
+All Columns,dbo,spt_fallback_dev,xdttm_ins
+All Columns,dbo,spt_fallback_dev,xdttm_last_ins_upd
+All Columns,dbo,spt_fallback_dev,xfallback_drive
+All Columns,dbo,spt_fallback_dev,xfallback_low
+All Columns,dbo,spt_fallback_dev,xserver_name
+All Columns,dbo,spt_fallback_usg,dbid
+All Columns,dbo,spt_fallback_usg,lstart
+All Columns,dbo,spt_fallback_usg,segmap
+All Columns,dbo,spt_fallback_usg,sizepg
+All Columns,dbo,spt_fallback_usg,vstart
+All Columns,dbo,spt_fallback_usg,xdttm_ins
+All Columns,dbo,spt_fallback_usg,xdttm_last_ins_upd
+All Columns,dbo,spt_fallback_usg,xfallback_vstart
+All Columns,dbo,spt_fallback_usg,xserver_name
+All Columns,dbo,spt_values,high
+All Columns,dbo,spt_values,low
+All Columns,dbo,spt_values,name
+All Columns,dbo,spt_values,number
+All Columns,dbo,spt_values,status
+All Columns,dbo,spt_values,type
+All Columns,dbo,spt_monitor,connections
+All Columns,dbo,spt_monitor,cpu_busy
+All Columns,dbo,spt_monitor,idle
+All Columns,dbo,spt_monitor,io_busy
+All Columns,dbo,spt_monitor,lastrun
+All Columns,dbo,spt_monitor,pack_errors
+All Columns,dbo,spt_monitor,pack_received
+All Columns,dbo,spt_monitor,pack_sent
+All Columns,dbo,spt_monitor,total_errors
+All Columns,dbo,spt_monitor,total_read
+All Columns,dbo,spt_monitor,total_write
+All Columns,dbo,MSreplication_options,install_failures
+All Columns,dbo,MSreplication_options,major_version
+All Columns,dbo,MSreplication_options,minor_version
+All Columns,dbo,MSreplication_options,optname
+All Columns,dbo,MSreplication_options,revision
+All Columns,dbo,MSreplication_options,value
