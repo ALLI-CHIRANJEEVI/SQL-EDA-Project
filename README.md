@@ -75,3 +75,8 @@ SQL-EDA-Project/
 │
 ├── README.md                # Project documentation
 └── LICENSE                  # License file (optional)
+```
+👤 Author
+
+Alli Chiranjeevi
+[🔗GitHub Profile](https://github.com/ALLI-CHIRANJEEVI)
